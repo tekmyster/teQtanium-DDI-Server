@@ -82,7 +82,7 @@ namespace DnsServerApp
                 if (!isPortableApp)
                     isPortableApp = configFolder is null; //no config folder specified so run as portable app
 
-                // teQtanium releases must not redirect users to an upstream installer.
+                // teQtanium DDI Server releases must not redirect users to an upstream installer.
                 service = new DnsWebService(isPortableApp, configFolder);
                 await service.StartAsync(throwIfBindFails);
 
@@ -125,7 +125,7 @@ namespace DnsServerApp
             }
             finally
             {
-                Console.WriteLine("\r\nTectanium DDI Server is stopping...");
+                Console.WriteLine("\r\nteQtanium DDI Server is stopping...");
 
                 service?.Dispose();
                 psr?.Dispose();

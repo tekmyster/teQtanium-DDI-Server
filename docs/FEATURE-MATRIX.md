@@ -6,7 +6,7 @@ This is a developing open-source DDI fork. Features have no paid software tier, 
 
 | Requested capability | Current behavior | Remaining requirements |
 | --- | --- | --- |
-| teQtanium baseline | Upstream engines retained; repeatable Release build; fork and draft PR | Immutable Linux packaging with manifests implemented; upgrades, compatibility and production qualification remain |
+| teQtanium DDI Server baseline | Upstream engines retained; repeatable Release build; fork and draft PR | Immutable Linux packaging with manifests implemented; upgrades, compatibility and production qualification remain |
 | Syslog forwarding | Native UDP/TCP, RFC 5424, both TCP framing modes, system/DHCP and security events, opt-in DNS queries, per-node settings and bounded queue; real collector and permission/backup tests | Native TLS, durable replay, collector acknowledgements and deployment-specific throughput qualification |
 | Multi-server DHCP allocation | Balanced disjoint scattered sequences, stable identities, exclusions, initial reservations, directory-synchronized Linux offer/ACK journals; three abrupt ACK power-cut tests passed | Broader crash-point/platform qualification; live membership/range/reservation migration and controller consensus |
 | More than two synchronized servers | All enrolled peers exchange sequenced snapshots over HTTPS; revisioned scope options reconcile from the primary; reachable peers continue during coordinator outage; three live local servers validated | Regional deployment, enrollment/DANE and scale qualification |

@@ -1,6 +1,6 @@
 # Install teQtanium DDI Server
 
-These alpha packages contain the teQtanium application, not server configuration or model weights. Verify SHA256SUMS before installation. Export a backup before changing an existing deployment.
+These alpha packages contain the teQtanium DDI Server application, not server configuration or model weights. Verify SHA256SUMS before installation. Export a backup before changing an existing deployment.
 
 | Download | Use |
 | --- | --- |

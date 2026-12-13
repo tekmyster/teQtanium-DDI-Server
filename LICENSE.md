@@ -11,7 +11,7 @@ teQtanium DDI Server is a derivative of Technitium DNS Server. Original copyrigh
 ### Domain A: Upstream GPL-3.0
 All files that existed in Technitium DNS Server at fork time and modifications to those files remain licensed under GNU General Public License v3.0 (GPL-3.0). See LICENSE-GPL3 file and THIRD-PARTY-NOTICES.md.
 
-### Domain B: teQtanium Private — Tekmyster Industries, LLC
+### Domain B: teQtanium DDI Server Private — Tekmyster Industries, LLC
 All new files created by Tekmyster Industries, LLC under Apps/Tectanium.*/**, Tectanium.*/**, Tectanium.WindowsService/**, DnsServerCore/**/Tectanium/**, packaging/tectanium/**, docs/tectanium/** are proprietary commercial, Copyright (c) 2026 Tekmyster Industries, LLC. All Rights Reserved.
 
 ## Free Community Edition — No Key Required
@@ -41,7 +41,7 @@ Verified non-profits get FREE Enterprise unlimited. Email nonprofits@tekmyster.c
 
 ## Restrictions
 
-You may not offer teQtanium as hosted SaaS to third parties without OEM license. You must preserve GPL-3.0 notices for Domain A.
+You may not offer teQtanium DDI Server as hosted SaaS to third parties without OEM license. You must preserve GPL-3.0 notices for Domain A.
 
 ## Summary
 

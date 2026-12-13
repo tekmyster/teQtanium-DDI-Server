@@ -22,7 +22,7 @@ if ($Uninstall) {
     Write-Output 'Service removed. Configuration and backups retained.'
     exit 0
 }
-if ($existing) { throw 'teQtanium is already installed. Export a backup and use the documented manual upgrade procedure.' }
+if ($existing) { throw 'teQtanium DDI Server is already installed. Export a backup and use the documented manual upgrade procedure.' }
 if (Test-Path -LiteralPath (Join-Path $dataPath 'auth.config')) { throw 'Existing configuration detected. Use a new directory and import a backup after installation.' }
 if ($appPath.Equals($dataPath, [StringComparison]::OrdinalIgnoreCase)) { throw 'Use separate application and configuration directories.' }
 $occupied = @(Get-NetTCPConnection -State Listen -ErrorAction SilentlyContinue | Where-Object { $_.LocalPort -in $DnsPort,$ConsolePort }) + @(Get-NetUDPEndpoint -ErrorAction SilentlyContinue | Where-Object { $_.LocalPort -eq $DnsPort })

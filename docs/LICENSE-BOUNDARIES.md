@@ -39,7 +39,7 @@ Files explicitly bearing the owner's All Rights Reserved header are also private
 
 ```text
 // Copyright (c) 2026 Tekmyster Industries, LLC. All Rights Reserved.
-// teQtanium Private Commercial — Free for Homelabs & Non-Profits under LICENSE.md Domain B
+// teQtanium DDI Server Private Commercial — Free for Homelabs & Non-Profits under LICENSE.md Domain B
 // Enterprise use 250+ IPs / 5k qps requires commercial license.
 // Contact: licensing@tekmyster.com | Non-profits: nonprofits@tekmyster.com | https://tekmyster.com
 ```

@@ -2,7 +2,7 @@
 
 ## License boundary
 
-Company: Tekmyster Industries, LLC. Product spelling: teQtanium. Keep all existing GPL notices. License failure must never stop DNS/DHCP; banner feedback only. See LICENSE.md for the requested edition terms, subject to the GPL scope in THIRD-PARTY-NOTICES.md.
+Company: Tekmyster Industries, LLC. Product name: teQtanium DDI Server. Keep all existing GPL notices. License failure must never stop DNS/DHCP; banner feedback only. See LICENSE.md for the requested edition terms, subject to the GPL scope in THIRD-PARTY-NOTICES.md.
 
 Latest owner instruction: all fork-specific code changes must remain private. Public publication is on hold. Do not push pending changes to a public repository, publish release assets, or upload changed source/binaries as public CI artifacts. This confidentiality requirement does not relicense upstream GPL modifications. Keep their original GPL notices. Private deployment/build work may continue without public publication.
 
@@ -26,4 +26,4 @@ If the fresh-session check fails, retain the original session and correct or saf
 
 ## Verified change delivery
 
-Standing user requirement: compile changes, update GitHub and update the production teQtanium deployment as changes are made. Deliver each coherent change set after the relevant build and checks pass. Stage verified immutable binaries, back up current configuration and lease authority, maintain DNS availability through a validated DNS-only standby where needed, preserve DNS/DHCP settings, and verify fresh administrative access and service behavior after deployment. Do not run the fresh-install packages over an existing production installation. The administrative-session requirement above continues to apply to any access or credential change.
+Standing user requirement: compile changes, update GitHub and update the production teQtanium DDI Server deployment as changes are made. Deliver each coherent change set after the relevant build and checks pass. Stage verified immutable binaries, back up current configuration and lease authority, maintain DNS availability through a validated DNS-only standby where needed, preserve DNS/DHCP settings, and verify fresh administrative access and service behavior after deployment. Do not run the fresh-install packages over an existing production installation. The administrative-session requirement above continues to apply to any access or credential change.

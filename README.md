@@ -12,7 +12,7 @@ Built by Tekmyster Industries, LLC. Fork of Technitium DNS Server — original c
 
 **Current version: 0.1.0-alpha.4.** See [feature status](docs/FEATURE-MATRIX.md) for implemented capabilities and remaining work.
 
-<img src="docs/branding/teqtanium-original.svg" alt="teQtanium logo" width="96" height="96" />
+<img src="docs/branding/teqtanium-original.svg" alt="teQtanium DDI Server logo" width="96" height="96" />
 
 ## Downloads
 
@@ -23,19 +23,19 @@ Built by Tekmyster Industries, LLC. Fork of Technitium DNS Server — original c
 | Windows / Linux / macOS / Raspberry Pi | Portable ZIP or tar.gz; requires the .NET 10 ASP.NET Core Runtime |
 | Docker | Loadable Linux x64 image archive and Compose example |
 
-Release downloads include SHA256SUMS. The installers use separate teQtanium services and configuration directories, generate an initial admin credential, and leave host DNS and firewall settings unchanged. Windows setup is unsigned. Existing deployments require the [backup and migration workflow](docs/BACKUP-MIGRATION.md); the alpha installers do not replace them automatically.
+Release downloads include SHA256SUMS. The installers use separate teQtanium DDI Server services and configuration directories, generate an initial admin credential, and leave host DNS and firewall settings unchanged. Windows setup is unsigned. Existing deployments require the [backup and migration workflow](docs/BACKUP-MIGRATION.md); the alpha installers do not replace them automatically.
 
 ## Console
 
 The screenshots below show an isolated demonstration with example data.
 
-![teQtanium IP address inventory](docs/screenshots/ipam.png)
+![teQtanium DDI Server IP address inventory](docs/screenshots/ipam.png)
 
-![teQtanium security evidence](docs/screenshots/security.png)
+![teQtanium DDI Server security evidence](docs/screenshots/security.png)
 
-![teQtanium About page](docs/screenshots/about.png)
+![teQtanium DDI Server About page](docs/screenshots/about.png)
 
-![teQtanium syslog forwarding](docs/screenshots/syslog.png)
+![teQtanium DDI Server syslog forwarding](docs/screenshots/syslog.png)
 
 ## Capabilities
 
@@ -53,9 +53,9 @@ Predictive intelligence, trained classifiers, learned baselines, DHCPv6 and seve
 
 ## App stores
 
-In Apps, open **App stores** and select **Technitium** to use its existing in-console catalog, or **teQtanium** to visit [tectanium.tekmyster.com](https://tectanium.tekmyster.com). ZIP installation remains available.
+In Apps, open **App stores** and select **Technitium** to use its existing in-console catalog, or **teQtanium DDI Server** to visit [tectanium.tekmyster.com](https://tectanium.tekmyster.com). ZIP installation remains available.
 
-![App store choices](docs/screenshots/app-stores.jpg) The teQtanium portal entry does not imply that a hosted catalog has been deployed or verified.
+![App store choices](docs/screenshots/app-stores.jpg) The teQtanium DDI Server portal entry does not imply that a hosted catalog has been deployed or verified.
 
 ## Documentation
 
@@ -76,4 +76,4 @@ See [the edition terms](LICENSE.md), [upstream GPL v3](LICENSE-GPL3), and [licen
 
 ## Support the project
 
-If you find teQtanium useful and would like to support its development, you can [support the project on Patreon](https://www.patreon.com/teQtanium). Thank you for your support!
+If you find teQtanium DDI Server useful and would like to support its development, you can [support the project on Patreon](https://www.patreon.com/teQtanium). Thank you for your support!
