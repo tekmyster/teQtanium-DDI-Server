@@ -826,7 +826,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                                                     <button id="appStoresMenu" type="button" class="btn btn-primary dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">App stores <span class="caret" aria-hidden="true"></span></button>
                                                     <ul class="dropdown-menu dropdown-menu-right" aria-labelledby="appStoresMenu">
                                                         <li><a href="#" onclick="showStoreAppsModal(); return false;">Technitium</a></li>
-                                                        <li><a href="https://tectanium.tekmyster.com" target="_blank" rel="noopener noreferrer">teQtanium</a></li>
+                                                        <li><a href="https://tectanium.tekmyster.com" target="_blank" rel="noopener noreferrer">teQtanium DDI Server</a></li>
                                                     </ul>
                                                 </div>
                                                 <button type="button" class="btn btn-primary" style="padding: 2px 0px; width: 100px;" onclick="showInstallAppModal();">Install</button>
@@ -3873,7 +3873,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                                 <div id="mainPanelTabPaneAbout" role="tabpanel" class="tab-pane" style="padding: 40px 0 20px 0;">
 
                                     <div class="about" style="text-align: center;">
-                                        <img src="img/teqtanium.svg" width="96" height="96" alt="teQtanium" />
+                                        <img src="img/teqtanium.svg" width="96" height="96" alt="teQtanium DDI Server" />
                                         <h1>teQtanium DDI Server</h1>
                                         <p>Version <span id="lblAboutVersion"></span></p>
                                         <p>Server up since <span id="lblAboutUptime"></span></p>
@@ -3883,7 +3883,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                                         <h3>Documentation</h3>
                                         <p><a href="https://github.com/tekmyster/teQtanium-DDI-Server/blob/ddi-foundation/APIDOCS.md" target="_blank" rel="noopener noreferrer">HTTP API</a> &middot; <a href="https://github.com/tekmyster/teQtanium-DDI-Server/blob/ddi-foundation/docs/FEATURE-MATRIX.md" target="_blank" rel="noopener noreferrer">Feature status</a> &middot; <a href="https://github.com/tekmyster/teQtanium-DDI-Server/blob/ddi-foundation/packaging/INSTALL.md" target="_blank" rel="noopener noreferrer">Installation</a></p>
                                         <details style="max-width: 800px; margin: 20px auto;"><summary>License and third-party notices</summary>
-                                            <p>Copyright (C) 2026 Shreyas Zare (shreyas@technitium.com). Additional changes by teQtanium contributors.</p>
+                                            <p>Copyright (C) 2026 Shreyas Zare (shreyas@technitium.com). Additional changes by teQtanium DDI Server contributors.</p>
                                             <p>The DNS engine and its modifications remain under GNU GPL v3. This program comes with no warranty. See <a href="https://github.com/tekmyster/teQtanium-DDI-Server/blob/ddi-foundation/LICENSE" target="_blank" rel="noopener noreferrer">GPL license</a>, <a href="https://github.com/tekmyster/teQtanium-DDI-Server/blob/ddi-foundation/LICENSE.md" target="_blank" rel="noopener noreferrer">Edition terms</a> and <a href="https://github.com/tekmyster/teQtanium-DDI-Server/blob/ddi-foundation/THIRD-PARTY-NOTICES.md" target="_blank" rel="noopener noreferrer">Third-party notices</a>.</p>
                                         </details>
                                     </div>
@@ -4251,7 +4251,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                         <li>Just refresh this web page in the web browser to auto login with default credentials and quickly change the password.</li>
                     </ol>
                     <p>On Linux, stop the DNS Server by running 'sudo systemctl stop dns' command and 'sudo systemctl start dns' command to start it.</p>
-                    <p>On Windows, press Win+R to open Run, enter 'services.msc', and press enter to open Services console. Find service named 'teQtanium DDI Server' and use the Action menu to start/stop it.</p>
+                    <p>On Windows, press Win+R to open Run, enter 'services.msc', and press enter to open Services console. Find the teQtanium DDI Server service (service ID: TectaniumDDI) and use the Action menu to start/stop it.</p>
                     <p><b>Note: </b>To reset 'admin' password, you will need file system access on the server running this DNS Server. If the 'admin' user does not exists then it will be created automatically. If the 'admin' user has Two-factor Authentication (2FA) configured then it will be disabled too.</p>
                 </div>
                 <div class="modal-footer">

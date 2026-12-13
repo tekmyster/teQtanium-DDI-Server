@@ -1,4 +1,4 @@
-# teQnatium logo assets
+# teQtanium DDI Server logo assets
 
 The original is the master three-part T on a charcoal tile. SVG files are scalable originals; PNG files are 1024 × 1024 exports. Preserve the originals when exploring new directions.
 
@@ -11,4 +11,4 @@ The original is the master three-part T on a charcoal tile. SVG files are scalab
 
 Do not stretch the mark, rearrange its three pieces or substitute status colors. Keep at least eight units of clear space around it on the 64-unit design grid. The console and public DNS page use a copy of the original SVG; ICO exports supply 16, 32, 48 and 64-pixel favicons.
 
-The Q mark is the current teQnatium identity. Earlier `tectanium-*` SVG and PNG originals are preserved unchanged for historical use. Compatibility image paths in the console render the current mark.
+The Q mark is the current teQtanium DDI Server identity. Earlier `tectanium-*` SVG and PNG originals are preserved unchanged for historical use. Compatibility image paths in the console render the current mark.
